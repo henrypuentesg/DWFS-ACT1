@@ -1,0 +1,59 @@
+/* src/pages/Landing/Landing.css */
+@import '../../styles/variables.css';
+
+.landing-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--primary-gradient);
+}
+
+.landing-content {
+  text-align: center;
+  color: var(--text-light);
+  animation: fadeIn 0.8s ease-in;
+}
+
+.book-icon {
+  font-size: 80px;
+  margin-bottom: var(--spacing-lg);
+  animation: bounce 1s infinite;
+}
+
+.landing-title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  margin: var(--spacing-md) 0;
+  letter-spacing: 1px;
+}
+
+.landing-subtitle {
+  font-size: var(--font-size-lg);
+  opacity: 0.9;
+  margin-bottom: var(--spacing-2xl);
+  font-weight: 300;
+}
+
+.loading-dots {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-xl);
+}
+
+.loading-dots span {
+  width: 12px;
+  height: 12px;
+  background: var(--text-light);
+  border-radius: 50%;
+  animation: pulse 1.4s infinite;
+}
+
+.loading-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loading-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
